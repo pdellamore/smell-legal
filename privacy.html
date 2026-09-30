@@ -98,7 +98,7 @@
 <main>
 
 <h1>Política de Privacidade</h1>
-<p class="meta">Smell — o diário olfativo · Última atualização: 7 de setembro de 2026</p>
+<p class="meta">Smell — o diário olfativo · Última atualização: 30 de setembro de 2026</p>
 
 <p class="lead">O Smell é um diário: você registra os perfumes que usa, e o app devolve
 o retrato do seu gosto ao longo do tempo. Esses registros são <strong>seus</strong>.
@@ -211,6 +211,25 @@ nos termos da Lei Geral de Proteção de Dados — Lei 13.709/2018).</p>
       <td>Nenhum lugar (usada em tempo real)</td>
     </tr>
     <tr>
+      <td><strong>O par</strong><br>(só se você combinar com alguém)</td>
+      <td>Permitir que você e <strong>uma</strong> outra pessoa, que vocês dois escolheram,
+      vejam a coleção e a lista de desejos um do outro (seção 4). Guardamos quem está
+      combinado com quem, a data e a hora em que <strong>cada um</strong> aceitou, e o
+      <strong>apelido</strong> que cada um dá ao outro. O apelido é o que você digitar — não
+      pedimos o nome real de ninguém — e fica na sua conta: a outra pessoa não vê como você a
+      chamou.</td>
+      <td>Aparelho e servidor</td>
+    </tr>
+    <tr>
+      <td><strong>O convite</strong><br>(só se você convidar alguém)</td>
+      <td>Deixar que a pessoa convidada aceite. O código de 6 caracteres que vai no link
+      <strong>não é guardado como texto</strong>: guardamos apenas uma impressão cifrada dele
+      (um <em>hash</em>), que serve para conferir o código digitado mas não permite
+      reconstruí-lo. Junto ficam o apelido que você deu a quem convidou e a validade do
+      convite — <strong>48 horas</strong>, e ele só pode ser usado uma vez.</td>
+      <td>Servidor (até expirar ou ser usado)</td>
+    </tr>
+    <tr>
       <td><strong>Métricas de uso do app</strong><br>(ex.: "abriu o app", "registrou um
       uso", "concluiu o cadastro")</td>
       <td>Entender se o app é útil e onde as pessoas travam. São <strong>contadores e
@@ -276,8 +295,9 @@ sai do celular para isso, e você pode desligá-las nos Ajustes do iOS a qualque
 
 <h2>4. Com quem compartilhamos</h2>
 <p>Apenas com os serviços necessários para o app funcionar, e apenas com o mínimo que
-cada um precisa. Esta é a lista <strong>atual</strong>; se ela mudar, atualizamos esta
-página e a data no topo.</p>
+cada um precisa — e, se você escolher, com <strong>uma pessoa</strong> que você mesmo
+convidou ou cujo convite aceitou (veja abaixo). Esta é a lista <strong>atual</strong>; se
+ela mudar, atualizamos esta página e a data no topo.</p>
 <table>
   <thead>
     <tr><th>Serviço</th><th>O que recebe</th><th>Onde</th></tr>
@@ -286,8 +306,8 @@ página e a data no topo.</p>
     <tr>
       <td><strong>Supabase</strong> (banco de dados, autenticação e armazenamento)</td>
       <td>Todos os dados guardados no servidor: conta, nome, e-mail, preferências, faixa
-      etária e gênero (se você responder), coleção, registros de uso e as fotos de frascos
-      que você escaneia. Recebe também as buscas de perfume, em uma lista à parte que não
+      etária e gênero (se você responder), coleção, registros de uso, as fotos de frascos
+      que você escaneia e, se você combinar com alguém, o par e o convite. Recebe também as buscas de perfume, em uma lista à parte que não
       tem ligação com a sua conta.</td>
       <td>Estados Unidos</td>
     </tr>
@@ -331,6 +351,24 @@ página e a data no topo.</p>
     </tr>
   </tbody>
 </table>
+<h3>A pessoa com quem você combina</h3>
+<p>Se você convidar alguém para <strong>combinar perfumes</strong>, ou aceitar o convite de
+alguém, essa pessoa passa a ver parte dos seus dados — e você, a mesma parte dos dela. Isso
+só começa depois que <strong>os dois</strong> aceitam: quem convida aceita ao criar o
+convite, quem é convidado aceita na tela do convite, e cada aceite fica registrado com data e
+hora. Cada pessoa combina com <strong>uma</strong> outra de cada vez.</p>
+<p><strong>O que ela vê</strong>, apenas para leitura: os frascos da sua coleção e da sua
+lista de desejos, com marca, nome, concentração, família olfativa, acordes e a imagem do
+perfume que vem da nossa base de dados.</p>
+<p><strong>O que ela nunca vê:</strong> os seus registros de uso — o que você usou, em que dia,
+a que horas —, o contexto desses registros, como a condição do tempo, a sua localização, as
+fotos que você tirou dos seus frascos, os frascos que você retirou da coleção e o apelido que
+você deu a ela. Ela também não vê o seu nome: para ela, você aparece com o apelido que ela
+mesma escolheu.</p>
+<p>Qualquer um dos dois pode <strong>desfazer</strong> o par a qualquer momento, nos Ajustes
+do app, sem precisar da concordância do outro e sem que o app avise ninguém. Desfeito o par, o
+acesso acaba <strong>para os dois, na hora</strong>: nenhum passa a ver mais nada do outro.</p>
+
 <p>Também podemos divulgar dados se formos legalmente obrigados por ordem de autoridade
 competente.</p>
 
@@ -346,9 +384,11 @@ compatíveis com a LGPD e com o Regulamento Geral de Proteção de Dados europeu
   <strong>e-mail como dado de cadastro</strong>: é o que permite reconhecer a sua conta
   quando você entra de novo.</li>
   <li><strong>Consentimento</strong> (art. 7º, I): câmera, localização, notificações,
-  <strong>faixa etária e gênero</strong> e o <strong>envio de novidades por e-mail</strong>.
-  São opcionais, pedidos no momento do uso, e você pode revogar a qualquer momento — as
-  permissões do iOS nos Ajustes do iOS, e as novidades nos Ajustes do próprio app. O app
+  <strong>faixa etária e gênero</strong>, o <strong>envio de novidades por e-mail</strong> e o
+  <strong>par</strong> — mostrar a sua coleção e a sua lista de desejos à pessoa com quem você
+  combinou. São opcionais, pedidos no momento do uso, e você pode revogar a qualquer
+  momento — as permissões do iOS nos Ajustes do iOS, e as novidades e o par nos Ajustes do
+  próprio app. O app
   continua funcionando sem qualquer um deles.</li>
   <li><strong>Legítimo interesse</strong> (art. 7º, IX): métricas de uso agregadas, as
   buscas de perfume desvinculadas da conta — para saber quais frascos faltam no nosso
@@ -368,6 +408,10 @@ retidas por até 12 meses.</p>
 <p>As <strong>fotos de frascos</strong> ficam guardadas por até <strong>12 meses</strong>
 a contar do escaneamento, e depois são apagadas. Se você excluir a conta antes disso, elas
 vão junto, na hora (seção 7).</p>
+<p>O <strong>par</strong> dura até um dos dois desfazê-lo ou excluir a conta; desfeito, ele
+é apagado, com os apelidos. Um <strong>convite</strong> que ninguém aceitou deixa de valer
+em <strong>48 horas</strong>, e é apagado quando você cria um convite novo ou quando o par é
+desfeito.</p>
 <p>As <strong>buscas de perfume</strong> não têm prazo, e por um motivo que preferimos
 dizer com todas as letras: como elas nunca ficaram ligadas à sua conta, <strong>não são
 apagadas quando você exclui a conta</strong> — não há como localizar quais linhas seriam
@@ -381,11 +425,16 @@ catálogo. Esse é o outro lado de guardá-las sem identificar você.</p>
   engrenagem no canto superior e escolha <strong>Excluir conta</strong>. Depois de duas
   confirmações, apagamos do servidor os seus registros de uso, a sua coleção, as fotos de
   frascos que você escaneou e o seu perfil — incluindo faixa etária, gênero e a autorização
-  de novidades —, encerramos a sua conta de autenticação, que é onde o seu e-mail fica, e
+  de novidades —, desfazemos o seu par, se houver, e apagamos os seus convites, encerramos a
+  sua conta de autenticação, que é onde o seu e-mail fica, e
   limpamos os dados do aparelho.
   <strong>A ação é imediata e irreversível</strong> — não há backup nem período de
   carência.
 </div>
+
+<p><strong>Desfazer o par</strong> não exige excluir a conta: fica nos Ajustes do app, e
+qualquer um dos dois pode fazê-lo sozinho, a qualquer momento. A outra pessoa deixa de ver a
+sua coleção e a sua lista de desejos na hora — e você, as dela.</p>
 
 <p>As <strong>buscas de perfume</strong> ficam de fora dessa exclusão, porque nunca
 estiveram ligadas à sua conta — não há o que localizar. A seção 6 explica.</p>
@@ -401,7 +450,9 @@ dias.</p>
   <li>Toda a comunicação com nossos servidores é criptografada (HTTPS/TLS).</li>
   <li>O banco de dados aplica <strong>isolamento por linha</strong>: cada consulta é
   filtrada pelo próprio banco de dados com base na sua conta autenticada. Uma pessoa não
-  consegue ler os dados de outra, mesmo que tente.</li>
+  consegue ler os dados de outra, mesmo que tente. A única exceção é a que você mesmo
+  autoriza: a pessoa com quem você combinou lê a sua coleção e a sua lista de desejos — e
+  nada além delas —, só enquanto o par existir (seção 4).</li>
   <li>As chaves dos serviços de inteligência artificial ficam apenas no servidor, nunca
   dentro do aplicativo.</li>
   <li>O histórico do diário é imutável no servidor: registros não podem ser alterados por
@@ -430,6 +481,15 @@ pediremos <strong>um novo consentimento</strong>, em vez de presumir o antigo.</
     <tr><th>Data</th><th>O que mudou</th></tr>
   </thead>
   <tbody>
+    <tr><td>30 de setembro de 2026</td><td>Passou a existir <strong>combinar perfumes com
+    outra pessoa</strong>. Se você e uma pessoa que você escolheu aceitarem, cada um passa a
+    ver a <strong>coleção e a lista de desejos</strong> do outro — marca, nome, concentração,
+    família, acordes e a imagem do catálogo. <strong>Os registros de uso não cruzam</strong>:
+    o que cada um usa, quando e onde, o clima, as fotos que cada um tirou e os frascos
+    retirados continuam só de quem os registrou. Passamos a guardar o par (quem com quem, e
+    quando cada um aceitou), o apelido que cada um dá ao outro e o convite — este só como
+    <em>hash</em> do código, válido por 48 horas. Qualquer um dos dois desfaz o par nos
+    Ajustes, e excluir a conta também o desfaz.</td></tr>
     <tr><td>7 de setembro de 2026</td><td>O controlador dos seus dados passou a ser a
     <strong>SMELL LTDA</strong> (CNPJ 68.923.665/0001-00), empresa constituída para operar
     o Smell, no lugar da pessoa física que constava antes. O canal de privacidade passou a
